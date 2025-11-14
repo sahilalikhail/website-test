@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JIBREAL GROUP</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://use.fontawesome.com/releases/v5.14.0/css/all.css"
+      integrity="sha384-HzLeBuhoNPvSl5KYnjx0BT+WB0QEEqLprO+NBkkk5gbc67FTaL7XIGa2w1L0Xbgc"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <!-- Navbar Section -->
+    <nav class="navbar">
+      <div class="navbar__container">
+        <a href="#home" id="navbar__logo">
+            <img src="image/logo.png" alt="JIBREAL GROUP Logo">
+        </a>
+        <div class="navbar__toggle" id="mobile-menu">
+          <span class="bar"></span> <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+        <ul class="navbar__menu">
+          <li class="navbar__item">
+            <a href="#home" class="navbar__links" id="home-page">Home</a>
+          </li>
+          <li class="navbar__item">
+            <a href="#about" class="navbar__links" id="about-page">About</a>
+          </li>
+          <li class="navbar__item">
+            <a href="#services" class="navbar__links" id="services-page">Services</a>
+          </li>
+          <li class="navbar__btn">
+            <a href="#contact-us" class="button" id="contactus">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero" id="home">
+      <div class="hero__container">
+        <h1 class="hero__heading">Welcome to <span>JIBREAL GROUP </span></h1>
+        <p class="hero__description">Your trusted partner for high-quality wrapping, protection, and tinting services.<br><br>We help homeowners, shop owners, and businesses transform and protect their spaces without the cost and mess of traditional renovations. Whether you want a fresh, modern kitchen, a luxury-look table, protected stone surfaces, or tinted windows for privacy, we bring style, function, and durability together in every project.</p>
+        <button class="main__btn"><a href="#contact-us">Contact Us</a></button>
+      </div>
+    </div>
+
+    <!-- About Section -->
+    <div class="main" id="about">
+      <div class="main__container">
+        <div class="main__img--container">
+          <div class="main__img--card">
+              <img src="image/about.png">
+          </div>
+        </div>
+        <div class="main__content">
+          <h1>ABOUT US</h1>
+          <h2>Who We Are</h2>
+          <p>At <b>JIBREAL GROUP</b>, we specialize in surface transformations and protection solutions. Our passion is giving existing furniture, counters, and surfaces a brand-new look and longer life.<br><br>We know replacing cabinets, desks, or stone counters can be costly. That’s why we offer wrapping and PPF solutions that are affordable, stylish, and long-lasting—without compromising on quality.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Services Section -->
+    <div class="services" id="services">
+      <h1>Our Services</h1>
+      <div class="services__wrapper">
+        <div class="services__card card1">
+          <h2>Kitchen & Cabinet Wrapping</h2>
+          <p>Transform your kitchen without replacing it. Choose from matte, glossy, wood grain, or marble-effect finishes.</p>
+        </div>
+        <div class="services__card card2">
+          <h2>Table & Front Desk Wrapping</h2>
+          <p>Give your tables, conference desks, or front counters a stylish new look while protecting them from scratches and stains.</p>
+        </div>
+        <div class="services__card card3">
+          <h2>PPF for Stone & Tables</h2>
+          <p>Luxury surfaces deserve luxury protection. Our clear, invisible PPF keeps your expensive stone or table surfaces looking brand new.</p>
+        </div>
+        <div class="services__card card4">
+          <h2>Window Tinting for Homes & Shops</h2>
+          <p>Enjoy privacy, comfort, and energy savings with professional window tinting.</p>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact-us">
+      <div class="contact__container">
+        <h1>Contact Us</h1>
+          
+        <div class="contact__content">
+          <!-- Contact Form -->  
+          <form action="https://api.web3forms.com/submit" method="POST" class="contact__form">
+              <input type="hidden" name="access_key" value="7703e772-c1b9-42fd-86b3-14b210105dea">
+              <input type="text" name="name" placeholder="Your Name" required>
+              <input type="email" name="email" placeholder="Your Email" required>
+              <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+              <button type="submit" class="submit__btn">Submit</button>
+          </form>
+
+          <!-- Contact Info -->
+          <div class="contact__info">
+              <h2>Get in Touch</h2>
+              <p>Reach out to <i><b>JIBREAL GROUP</b></i> for a free quote—we’re ready to transform your space with style and quality.</p>
+              <br>
+              <br>
+              <p><strong>Email:</strong><i> jibrealgroup@gmail.com</i></p>
+              <p><strong>Phone:</strong><i> +1 (437) 436-3538</i></p>
+          </div>    
+        </div>
+      </div>
+    </section>     
+
+    <!-- Footer Section -->
+    <div class="footer__container">
+      <div class="footer__links">
+        <div class="footer__link--wrapper">
+          <div class="footer__link--items">
+            <h2>About Us</h2>
+            <a href="/sign__up">How it works</a> <a href="/">Testimonials</a>
+            <a href="/">Careers</a> <a href="/">Terms of Service</a>
+          </div>
+          <div class="footer__link--items">
+            <h2>Contact Us</h2>
+            <a href="#contact-us">Get in Touch</a> 
+            <a>+1 (437) 436-3538</a>
+            <a>jibrealgroup@gmail.com</a>
+          </div>
+        </div>
+        <div class="footer__link--wrapper">
+          <div class="footer__link--items">
+            <h2>Social Media</h2>
+            <a href="/">Instagram</a> <a href="/">Facebook</a>
+            <a href="/">Tiktok</a>
+          </div>
+        </div>
+      </div>
+      <section class="social__media">
+        <div class="social__media--wrap">
+          <div class="footer__logo">
+            <a href="/" id="footer__logo">COLOR</a>
+          </div>
+          <p class="website__rights">© COLOR 2020. All rights reserved</p>
+          <div class="social__icons">
+            <a href="/" class="social__icon--link" target="_blank"
+              ><i class="fab fa-facebook"></i
+            ></a>
+            <a href="/" class="social__icon--link"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="/" class="social__icon--link"
+              ><i class="fab fa-tiktok"></i
+            ></a>
+            <a href="/" class="social__icon--link"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a href="/" class="social__icon--link"
+              ><i class="fab fa-twitter"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
